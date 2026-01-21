@@ -3,14 +3,28 @@ import { Link } from 'react-router-dom'
 
 function Header() {
     return (
-        <div >
-            <ul className="flex justify-center space-x-6">
+        <div>
+            <header className='px-10 pt-5 pb-4' >
+                <ul className="flex justify-center gap-8">
+                    <li>
+                        <Link to="/">Home</Link>
+                    </li>
+                    <li>
+                        <Link to="/products">Products</Link>
+                    </li>
+                    <li>
+                        <Link to="/about">Gifting</Link>
+                    </li>
+                    <li>
+                        <Link to="/about">About</Link>
+                    </li>
+                </ul>
+            </header>
+            <div className="px-10 pt-5 pb-4 bg-blue-950 mx-auto">
 
-                <Link to="/" ><li>Home</li></Link>
-                <Link to="/products" ><li>Products</li></Link>
-                <Link to="/about" ><li>About</li></Link>
-            </ul>
+            </div>
         </div>
+
     )
 }
 
