@@ -123,6 +123,7 @@ function Home() {
                     title={product.title}
                     description={product.description}
                     image={product.image}
+                    price={product.price}
                   />
                 </div>
               ))}
